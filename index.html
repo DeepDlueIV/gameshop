@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whitethorn Games | Pleasant, Easy-Going Games for Everyone</title>
+  <meta
+    name="description"
+    content="Whitethorn Games publishes approachable, low-stress indie games built around comfort, curiosity, accessibility, and play at your own pace."
+  >
+  <meta name="theme-color" content="#17352a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Whitethorn Games | Pleasant, Easy-Going Games for Everyone">
+  <meta
+    property="og:description"
+    content="A one-page home for Whitethorn's easy-going catalog, featured releases, platform links, accessibility values, and developer contact."
+  >
+  <meta
+    property="og:image"
+    content="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1736535770891-30N3UAK6LKRLSF4TGNPB/Facebook_Banner_1500x505.png?format=2500w"
+  >
+  <meta property="og:url" content="https://whitethorngames.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Whitethorn Games | Pleasant, Easy-Going Games for Everyone">
+  <meta
+    name="twitter:description"
+    content="Approachable indies, featured games, accessibility-first values, and clean routes to support, newsletter, and publishing."
+  >
+  <meta
+    name="twitter:image"
+    content="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1736535770891-30N3UAK6LKRLSF4TGNPB/Facebook_Banner_1500x505.png?format=2500w"
+  >
+  <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4efe3;
+      --bg-soft: #fbf8f0;
+      --surface: rgba(255, 252, 245, 0.8);
+      --surface-strong: #fffaf1;
+      --text: #17352a;
+      --muted: #55766a;
+      --line: rgba(23, 53, 42, 0.12);
+      --accent: #efc765;
+      --accent-deep: #b87e2d;
+      --forest: #23483a;
+      --forest-deep: #17352a;
+      --shadow: 0 24px 60px rgba(23, 53, 42, 0.14);
+      --radius: 24px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(239, 199, 101, 0.35), transparent 28%),
+        radial-gradient(circle at top right, rgba(109, 161, 139, 0.24), transparent 32%),
+        linear-gradient(180deg, #fbf8f0 0%, #f5efe4 100%);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -48px;
+      padding: 10px 14px;
+      background: var(--forest-deep);
+      color: #fff;
+      border-radius: 999px;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .shell {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(239, 199, 101, 0.18);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2,
+    .hero-copy h1,
+    .cta-copy h2 {
+      margin: 0;
+      font-family: "Fraunces", serif;
+      line-height: 0.97;
+      letter-spacing: -0.04em;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 3.6rem);
+      margin-bottom: 16px;
+    }
+
+    .section-head p,
+    .hero-copy p,
+    .cta-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      background: rgba(251, 248, 240, 0.82);
+      border-bottom: 1px solid rgba(23, 53, 42, 0.08);
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      object-fit: contain;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(23, 53, 42, 0.08);
+      padding: 7px;
+      box-shadow: 0 12px 24px rgba(23, 53, 42, 0.1);
+    }
+
+    .brand-text strong,
+    .footer-brand strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-text span,
+    .footer-brand span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      padding: 9px 10px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      font-weight: 700;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible {
+      background: rgba(23, 53, 42, 0.08);
+      color: var(--text);
+      outline: none;
+    }
+
+    .nav .nav-cta,
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible,
+    .nav .nav-cta:hover,
+    .nav .nav-cta:focus-visible {
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .button-primary,
+    .nav .nav-cta {
+      color: var(--forest-deep);
+      background: linear-gradient(135deg, #f3d882, #efc765);
+      box-shadow: 0 16px 30px rgba(184, 126, 45, 0.2);
+    }
+
+    .button-secondary {
+      color: var(--forest-deep);
+      border-color: rgba(23, 53, 42, 0.16);
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    .hero {
+      padding: 54px 0 36px;
+    }
+
+    .hero-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-copy,
+    .hero-visual {
+      position: relative;
+      overflow: hidden;
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-copy {
+      padding: clamp(28px, 4vw, 52px);
+      background:
+        linear-gradient(145deg, rgba(23, 53, 42, 0.98), rgba(35, 72, 58, 0.92)),
+        linear-gradient(180deg, rgba(239, 199, 101, 0.18), transparent);
+      color: white;
+    }
+
+    .hero-copy p {
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 40rem;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(3rem, 7vw, 6.6rem);
+      margin: 18px 0 20px;
+      max-width: 10ch;
+    }
+
+    .hero-copy .lead {
+      font-size: 1.08rem;
+      max-width: 45rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 28px 0 30px;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .proof-chip {
+      padding: 14px 16px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .proof-chip strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: -0.03em;
+    }
+
+    .proof-chip span {
+      display: block;
+      margin-top: 4px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.88rem;
+    }
+
+    .hero-visual {
+      min-height: 620px;
+      padding: 18px;
+      background:
+        radial-gradient(circle at top, rgba(239, 199, 101, 0.24), transparent 38%),
+        linear-gradient(180deg, rgba(255, 250, 241, 0.96), rgba(234, 242, 236, 0.94));
+      border: 1px solid rgba(23, 53, 42, 0.08);
+    }
+
+    .visual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      height: 100%;
+    }
+
+    .visual-card,
+    .value-card,
+    .feature-card,
+    .platform-card,
+    .split-card,
+    .cta-card,
+    .footer-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+    }
+
+    .visual-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      min-height: 0;
+      box-shadow: 0 16px 28px rgba(23, 53, 42, 0.08);
+    }
+
+    .visual-card.large {
+      grid-column: span 2;
+    }
+
+    .visual-card img {
+      height: 100%;
+      min-height: 190px;
+      object-fit: cover;
+    }
+
+    .visual-copy {
+      padding: 16px 18px 18px;
+      background: linear-gradient(180deg, rgba(255, 250, 241, 0.75), rgba(255, 250, 241, 0.96));
+    }
+
+    .visual-copy strong {
+      display: block;
+      font-size: 1.02rem;
+      letter-spacing: -0.03em;
+      margin-bottom: 4px;
+    }
+
+    .visual-copy span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    main section {
+      padding: 42px 0;
+    }
+
+    .story-grid,
+    .platform-grid,
+    .split-grid,
+    .footer-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .story-grid {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .story-copy {
+      padding-right: 14px;
+    }
+
+    .story-copy p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .values {
+      display: grid;
+      gap: 16px;
+    }
+
+    .value-card,
+    .split-card,
+    .cta-card,
+    .footer-card {
+      padding: 22px;
+      box-shadow: 0 10px 24px rgba(23, 53, 42, 0.06);
+    }
+
+    .value-card strong,
+    .split-card h3,
+    .cta-card h3,
+    .footer-card h3 {
+      display: block;
+      font-size: 1.15rem;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+
+    .value-card p,
+    .split-card p,
+    .footer-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .feature-card img {
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .feature-copy {
+      padding: 22px;
+    }
+
+    .tag-row,
+    .catalog-list,
+    .link-list,
+    .footer-links,
+    .social-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag,
+    .catalog-list a,
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.64);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .feature-copy h3,
+    .catalog-heading {
+      margin: 0 0 10px;
+      font-family: "Fraunces", serif;
+      font-size: 1.9rem;
+      letter-spacing: -0.04em;
+    }
+
+    .feature-copy p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+
+    .feature-footer,
+    .footer-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .text-link {
+      color: var(--forest-deep);
+      font-weight: 800;
+    }
+
+    .catalog-panel,
+    .platform-panel,
+    .cta-band {
+      padding: clamp(24px, 3vw, 34px);
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+    }
+
+    .catalog-panel {
+      background:
+        linear-gradient(180deg, rgba(255, 250, 241, 0.96), rgba(248, 244, 234, 0.98));
+      border: 1px solid var(--line);
+    }
+
+    .catalog-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+      margin-bottom: 24px;
+    }
+
+    .catalog-top p {
+      margin: 0;
+      max-width: 52rem;
+      color: var(--muted);
+    }
+
+    .catalog-list a:hover,
+    .catalog-list a:focus-visible,
+    .link-pill:hover,
+    .link-pill:focus-visible,
+    .social-list a:hover,
+    .social-list a:focus-visible {
+      border-color: rgba(23, 53, 42, 0.2);
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+
+    .platform-panel {
+      background: linear-gradient(140deg, rgba(23, 53, 42, 0.98), rgba(35, 72, 58, 0.96));
+      color: white;
+    }
+
+    .platform-panel .section-head p,
+    .platform-card p,
+    .platform-card span {
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .platform-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .platform-card {
+      padding: 22px 18px;
+      border-color: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .platform-card strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .platform-links {
+      margin-top: 22px;
+    }
+
+    .platform-links .link-pill {
+      color: white;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .split-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .split-card ul,
+    .footer-links,
+    .notes {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .split-card li,
+    .notes li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .split-card li::before,
+    .notes li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.7em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-deep);
+    }
+
+    .cta-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 18px;
+      align-items: stretch;
+      background:
+        radial-gradient(circle at top left, rgba(239, 199, 101, 0.38), transparent 28%),
+        linear-gradient(160deg, rgba(255, 250, 241, 0.98), rgba(231, 240, 234, 0.98));
+      border: 1px solid var(--line);
+    }
+
+    .cta-copy h2 {
+      font-size: clamp(2.2rem, 4.6vw, 4.1rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .cta-card p + p {
+      margin-top: 10px;
+    }
+
+    .site-footer {
+      padding: 0 0 56px;
+    }
+
+    .footer-grid {
+      grid-template-columns: 1.1fr 0.9fr 0.9fr;
+      align-items: start;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 18px;
+      background: white;
+      border: 1px solid var(--line);
+      padding: 8px;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .footer-links a,
+    .social-list a {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .social-list a {
+      min-height: 40px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.64);
+    }
+
+    .footer-meta {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-wrap,
+      .story-grid,
+      .cta-band,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-grid,
+      .split-grid,
+      .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-visual {
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .shell {
+        width: min(calc(100% - 24px), var(--max));
+      }
+
+      .header-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+        white-space: nowrap;
+      }
+
+      .nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+
+      .hero-proof,
+      .feature-grid,
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-grid,
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-card.large {
+        grid-column: auto;
+      }
+
+      .catalog-top {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-copy,
+      .platform-panel,
+      .catalog-panel,
+      .cta-band {
+        border-radius: 28px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Whitethorn Games home">
+        <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png" alt="Whitethorn Games logo">
+        <span class="brand-text">
+          <strong>Whitethorn Games</strong>
+          <span>Pleasant, easy-going games for everyone</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#featured">Featured</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#platforms">Where to play</a>
+        <a href="#values">Values</a>
+        <a class="nav-cta" href="mailto:hello@whitethorngames.com">Pitch your game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">Defenders of easy games</span>
+          <h1>Pleasant, easy-going games for everyone.</h1>
+          <p class="lead">
+            Whitethorn Games publishes approachable indies that respect your time, welcome more kinds of players,
+            and prove low-stress play can still feel rich, stylish, and full of personality.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#featured">Explore the catalog</a>
+            <a class="button button-secondary" href="mailto:hello@whitethorngames.com">Developer inquiries</a>
+          </div>
+
+          <div class="hero-proof" aria-label="Whitethorn values">
+            <div class="proof-chip">
+              <strong>Easy-going</strong>
+              <span>No prior gaming knowledge required.</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Bite-sized</strong>
+              <span>Play in pieces and come back without penalty.</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Inclusive</strong>
+              <span>Accessibility and representation stay in scope.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Featured Whitethorn game artwork">
+          <div class="visual-grid">
+            <article class="visual-card large">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1712670943432-64YR64H5SJOFOQGQWA8G/BotanyManor_KeyArt_Landscape.png?format=2500w"
+                alt="Botany Manor artwork showing the manor grounds and gardens"
+              >
+              <div class="visual-copy">
+                <strong>Botany Manor</strong>
+                <span>Exploration puzzle design with a calm, tactile sense of discovery.</span>
+              </div>
+            </article>
+
+            <article class="visual-card">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1676335379024-5X4M3GQM4CC3NT50HX6H/Banner_01.png?format=2500w"
+                alt="Magical Delicacy pixel art marketplace scene"
+              >
+              <div class="visual-copy">
+                <strong>Magical Delicacy</strong>
+                <span>Wholesome cooking, platforming, and charm-forward craft.</span>
+              </div>
+            </article>
+
+            <article class="visual-card">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1741791173323-TVVRT3SMA661IE6JRJZF/SPS_KeyArtNoLogo4k.png?format=2500w"
+                alt="Spray Paint Simulator artwork with bright paint rollers and a cheerful scene"
+              >
+              <div class="visual-copy">
+                <strong>Spray Paint Simulator</strong>
+                <span>Relaxing restoration, creativity, and colorful satisfaction.</span>
+              </div>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell" id="about">
+      <div class="story-grid">
+        <div class="story-copy">
+          <div class="section-head">
+            <h2>Low-stress doesn't mean low ambition.</h2>
+            <p>
+              Whitethorn's strongest brand signal is simple: games should be welcoming. The catalog is built around
+              comfort, curiosity, and clarity, with titles that can be picked up by new players, enjoyed in small
+              sessions, and explored without shame or friction.
+            </p>
+          </div>
+
+          <p>
+            Across cozy adventures, gentle sims, friend-em-ups, and thoughtful narrative games, the throughline is a
+            respectful play experience. That includes accessibility work, inclusive publishing choices, and a clear
+            point of view about who games are for.
+          </p>
+          <p>
+            The result is a catalog with range, but also a real editorial identity: games that feel pleasant to enter,
+            easy to return to, and generous with the people playing them.
+          </p>
+        </div>
+
+        <div class="values" aria-label="Whitethorn brand pillars">
+          <article class="value-card">
+            <strong>Easy-going by design</strong>
+            <p>Approachable games that do not demand dexterity, genre fluency, or prior gaming habits to enjoy.</p>
+          </article>
+          <article class="value-card">
+            <strong>Built for real life</strong>
+            <p>Playable in small slices, easy to step away from, and welcoming when you come back later.</p>
+          </article>
+          <article class="value-card">
+            <strong>Inclusive in practice</strong>
+            <p>Accessibility, representation, and player comfort are treated as product choices, not afterthoughts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="featured">
+      <div class="section-head">
+        <h2>Featured games with a clear point of view.</h2>
+        <p>
+          A representative mix of the Whitethorn catalog: cozy, curious, colorful, and varied enough to show the
+          publisher's taste without turning this landing into a heavy archive.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1712670958175-36AAYDSTR5T4VH1U9SQ1/BotanyManor_KeyArt_Square.png?format=1500w" alt="Botany Manor key art">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Puzzle</span>
+              <span class="tag">Exploration</span>
+              <span class="tag">Relaxed discovery</span>
+            </div>
+            <h3>Botany Manor</h3>
+            <p>Explore a grand manor, follow clues hidden in books and objects, and bring forgotten flora back to life.</p>
+            <div class="feature-footer">
+              <a class="text-link" href="https://whitethorngames.com/botany-manor">View game</a>
+              <a class="text-link" href="https://whitethorngames.com/botany-manor-store-links">Where to play</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5dcd8f0b29397e43c93f389a/1573752709470/Calico+1.png?format=1500w" alt="Calico cat cafe artwork">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Cafe sim</span>
+              <span class="tag">Community</span>
+              <span class="tag">Casual</span>
+            </div>
+            <h3>Calico</h3>
+            <p>Build a cat cafe, collect cuddly animals, and fill a magical island with pastries, potions, and gentle chaos.</p>
+            <div class="feature-footer">
+              <a class="text-link" href="https://whitethorngames.com/calico">View game</a>
+              <a class="text-link" href="https://whitethorngames.com/calico-store-links">Where to play</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/60b543ae7a4d1705d0537976/1722525976794/lake_1920x1080_titled.png?format=1500w" alt="Lake artwork showing a postal truck in a small town">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Narrative</span>
+              <span class="tag">Slice of life</span>
+              <span class="tag">Choice-driven</span>
+            </div>
+            <h3>Lake</h3>
+            <p>Take a break from city life, deliver mail in your hometown, and shape a quiet story at your own pace.</p>
+            <div class="feature-footer">
+              <a class="text-link" href="https://whitethorngames.com/lake">View game</a>
+              <a class="text-link" href="https://whitethorngames.com/lake-store-links">Where to play</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/633d9e908ba5c86b3aea180c/1664993488283/MythWrecked.jpg?format=1500w" alt="Mythwrecked artwork of a bright island and ancient ruins">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Adventure</span>
+              <span class="tag">Exploration</span>
+              <span class="tag">Friend-em-up</span>
+            </div>
+            <h3>Mythwrecked: Ambrosia Island</h3>
+            <p>Restore the memories of forgotten Greek gods on a sunny island built for wandering, helping, and treasure hunting.</p>
+            <div class="feature-footer">
+              <a class="text-link" href="https://whitethorngames.com/mythwrecked">View game</a>
+              <a class="text-link" href="https://whitethorngames.com/mythwrecked-store-links">Where to play</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell" id="catalog">
+      <div class="catalog-panel">
+        <div class="catalog-top">
+          <div>
+            <span class="eyebrow" style="border-color: rgba(23, 53, 42, 0.12); color: var(--forest-deep);">Compact catalog</span>
+            <h2 class="catalog-heading">More of the catalog, without the clutter.</h2>
+            <p>
+              Whitethorn's breadth matters. This lighter layer shows the range of the label while keeping the page focused
+              on a clean story instead of reproducing a full archive.
+            </p>
+          </div>
+          <a class="button button-secondary" href="https://whitethorngames.com/wtg-all-games">Browse all games</a>
+        </div>
+
+        <div class="catalog-list" aria-label="Additional Whitethorn titles">
+          <a href="https://whitethorngames.com/aground">Aground</a>
+          <a href="https://whitethorngames.com/apico">APICO</a>
+          <a href="https://whitethorngames.com/beasts-of-maravilla-island">Beasts of Maravilla Island</a>
+          <a href="https://whitethorngames.com/evans-remains">Evan&apos;s Remains</a>
+          <a href="https://whitethorngames.com/kanaquest">Kana Quest</a>
+          <a href="https://whitethorngames.com/magicaldelicacy">Magical Delicacy</a>
+          <a href="https://whitethorngames.com/onsen-master">Onsen Master</a>
+          <a href="https://whitethorngames.com/princess-farmer">Princess Farmer</a>
+          <a href="https://whitethorngames.com/recall">RE:CALL</a>
+          <a href="https://whitethorngames.com/slime-heroes">Slime Heroes</a>
+          <a href="https://whitethorngames.com/spray-paint-simulator">Spray Paint Simulator</a>
+          <a href="https://whitethorngames.com/teacup">Teacup</a>
+          <a href="https://whitethorngames.com/the-forest-cathedral">The Forest Cathedral</a>
+          <a href="https://whitethorngames.com/we-should-talk">We Should Talk</a>
+          <a href="https://whitethorngames.com/wytchwood">Wytchwood</a>
+          <a href="https://whitethorngames.com/kernel-hearts">Kernel Hearts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="platforms">
+      <div class="platform-panel">
+        <div class="section-head">
+          <h2>Meet players where they already play.</h2>
+          <p>
+            Whitethorn's catalog spans the major platforms people actually use, which strengthens trust and makes the
+            landing useful instead of purely promotional.
+          </p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card">
+            <strong>PC storefronts</strong>
+            <p>Steam, Epic Games Store, GOG, and Humble give the catalog strong desktop reach.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Console</strong>
+            <p>Nintendo Switch, PlayStation, and Xbox support the easy pick-up-and-play positioning.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Mobile</strong>
+            <p>Selected titles extend the audience on Google Play and the App Store.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Store-link model</strong>
+            <p>Individual store pages keep "where to play" simple without forcing a heavy platform system into the landing.</p>
+          </article>
+        </div>
+
+        <div class="platform-links link-list" aria-label="Platform and store links">
+          <a class="link-pill" href="https://store.steampowered.com/curator/33246218-Whitethorn-Games/">Steam</a>
+          <a class="link-pill" href="https://whitethorngames.com/wtg-epic-games-store">Epic Games Store</a>
+          <a class="link-pill" href="https://whitethorngames.com/wtg-nintendo-switch-games">Nintendo Switch</a>
+          <a class="link-pill" href="https://whitethorngames.com/wtg-playstation-games">PlayStation</a>
+          <a class="link-pill" href="https://whitethorngames.com/whitethorn-games-anniversary-xbox">Xbox</a>
+          <a class="link-pill" href="https://www.gog.com/en/games?query=Whitethorn%20Games&order=desc:score">GOG</a>
+          <a class="link-pill" href="https://www.humblebundle.com/store/search?sort=bestselling&search=Whitethorn%20Games&page=1">Humble</a>
+          <a class="link-pill" href="https://play.google.com/store/apps/dev?id=8238310851330283279&hl=en&gl=US">Google Play</a>
+          <a class="link-pill" href="https://apps.apple.com/us/developer/whitethorn-digital/id1522810415">App Store</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="values">
+      <div class="section-head">
+        <h2>Accessibility and publishing with real utility.</h2>
+        <p>
+          These are high-signal trust builders from the old site. They deserve space on the landing, but in a tighter,
+          more useful form than the original multi-page sprawl.
+        </p>
+      </div>
+
+      <div class="split-grid">
+        <article class="split-card">
+          <h3>Accessibility and inclusion</h3>
+          <p>
+            Whitethorn positions accessibility as an active product concern. The site maintains a dedicated accessibility
+            hub and feature lists for individual games to help players decide what fits them best.
+          </p>
+          <ul>
+            <li>Pleasant, cozy, inclusive games for a wider range of lived experiences and preferences.</li>
+            <li>Per-game accessibility pages help players make informed choices before they buy.</li>
+            <li>Support stays easy to find with a bug report route and direct help email.</li>
+          </ul>
+          <div class="link-list" style="margin-top: 18px;">
+            <a class="link-pill" href="https://whitethorngames.com/accessibility">Accessibility hub</a>
+            <a class="link-pill" href="https://whitethorngames.com/support">Support</a>
+            <a class="link-pill" href="mailto:hello@whitethorngames.com">hello@whitethorngames.com</a>
+          </div>
+        </article>
+
+        <article class="split-card">
+          <h3>Publishing fit</h3>
+          <p>
+            The publishing pages underline the same editorial stance as the catalog: approachable games, inclusive teams,
+            and support that helps developers ship with more clarity and less chaos.
+          </p>
+          <ul>
+            <li>Looking for comfortable, rewarding experiences with clear accessibility and representation goals.</li>
+            <li>Publishing support includes QA, usability testing, localization, marketing, and funding guidance.</li>
+            <li>Public transparency metrics and sample agreement materials reinforce trust for prospective partners.</li>
+          </ul>
+          <ul class="notes">
+            <li>Founded in 2016 with 17 employees listed on the public transparency page.</li>
+            <li>Average direct funding per title is published as $280,000 with 29.45% average net revenue share.</li>
+          </ul>
+          <div class="link-list" style="margin-top: 18px;">
+            <a class="link-pill" href="mailto:hello@whitethorngames.com">Pitch your game</a>
+            <a class="link-pill" href="https://whitethorngames.com/publishing">Publishing overview</a>
+            <a class="link-pill" href="https://whitethorngames.com/transparency">Transparency metrics</a>
+            <a class="link-pill" href="https://drive.google.com/file/d/1R73TjT6A2ULycXSSD6Bv1IJLEKMO2Oik/view?usp=sharing">Agreement template</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell">
+      <div class="cta-band">
+        <div class="cta-copy">
+          <span class="eyebrow" style="border-color: rgba(23, 53, 42, 0.12); color: var(--forest-deep);">Stay connected</span>
+          <h2>News, support, and community without hunting for the right page.</h2>
+          <p>
+            The old site spreads these utilities across several pages. On a one-page landing, the better move is to keep
+            them grouped, obvious, and one click away.
+          </p>
+          <div class="cta-actions">
+            <a class="button button-primary" href="https://whitethorngames.com/newsletter">Join the newsletter</a>
+            <a class="button button-secondary" href="https://discord.gg/whitethorngames">Join Discord</a>
+          </div>
+        </div>
+
+        <aside class="cta-card">
+          <h3>Quick routes</h3>
+          <p>Get product updates and release news through the newsletter.</p>
+          <p>Report bugs through Whitethorn's support flow or reach the team directly by email.</p>
+          <p>Follow the publisher on social platforms for new trailers, showcases, and catalog updates.</p>
+          <div class="link-list" style="margin-top: 18px;">
+            <a class="link-pill" href="https://whitethorngames.com/whitethorn-games-news">News</a>
+            <a class="link-pill" href="https://whitethorngames.com/support">Report a bug</a>
+            <a class="link-pill" href="https://whitethorngames.com/careers">Careers</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-grid">
+      <section class="footer-card">
+        <div class="footer-brand">
+          <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png" alt="Whitethorn Games logo">
+          <div>
+            <strong>Whitethorn Games</strong>
+            <span>Approachable indies with comfort, clarity, and character.</span>
+          </div>
+        </div>
+        <p>
+          A distilled home for the catalog, values, and utility links that matter most in a first-stop publisher landing
+          experience.
+        </p>
+        <div class="footer-meta">
+          <span>&copy; 2026 Whitethorn Games</span>
+          <span>One page. Lightweight. Easy to navigate.</span>
+        </div>
+      </section>
+
+      <section class="footer-card">
+        <h3>Helpful links</h3>
+        <ul class="footer-links">
+          <li><a href="https://whitethorngames.com/wtg-all-games">All games</a></li>
+          <li><a href="https://whitethorngames.com/accessibility">Accessibility</a></li>
+          <li><a href="https://whitethorngames.com/support">Support</a></li>
+          <li><a href="https://whitethorngames.com/publishing">Publishing</a></li>
+          <li><a href="https://whitethorngames.com/transparency">Transparency</a></li>
+          <li><a href="https://whitethorngames.com/newsletter">Newsletter</a></li>
+          <li><a href="https://whitethorngames.com/whitethorn-games-news">News</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-card">
+        <h3>Contact and social</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@whitethorngames.com">hello@whitethorngames.com</a></li>
+          <li><a href="mailto:press@whitethorngames.com">press@whitethorngames.com</a></li>
+          <li><a href="https://forms.gle/jGBNeagGGjwJNTSQ9">Bug report form</a></li>
+          <li><a href="https://whitethorngames.com/careers">Careers</a></li>
+        </ul>
+        <div class="social-list" style="margin-top: 18px;">
+          <a href="https://discord.gg/whitethorngames">Discord</a>
+          <a href="https://www.instagram.com/whitethorngames/">Instagram</a>
+          <a href="https://twitter.com/whitethorngames">Twitter</a>
+          <a href="https://bsky.app/profile/whitethorngames.bsky.social">BlueSky</a>
+          <a href="https://www.facebook.com/WhitethornGames">Facebook</a>
+          <a href="https://www.tiktok.com/@whitethorngames">TikTok</a>
+          <a href="https://www.youtube.com/c/WhitethornGames">YouTube</a>
+        </div>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>
